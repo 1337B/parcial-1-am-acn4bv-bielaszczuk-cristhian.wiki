@@ -13,7 +13,7 @@
 > Expectativa mock vs Realidad
 
 <img width="370" height="830" alt="AdminSpeed" src="https://github.com/user-attachments/assets/5be69062-ff59-4f71-9ef8-9d2cb5ea246e" />
-<img width="423" height="749" alt="adminv" src="https://github.com/user-attachments/assets/c0ff474a-2622-4828-b17b-00a1513c711d" />
+<img width="440" height="700" alt="adminv" src="https://github.com/user-attachments/assets/c0ff474a-2622-4828-b17b-00a1513c711d" />
 
 ## Driver Dashboard
 
@@ -21,8 +21,6 @@
 
 <img width="440" height="960" alt="DriverDashb" src="https://github.com/user-attachments/assets/647a827f-ff1d-4c96-88be-72b9c2ce880d" />
 <img width="458" height="946" alt="driverc" src="https://github.com/user-attachments/assets/b7b9d478-4c54-48de-b17c-1688592bdc5b" />
-
-
 
 
 **Componentes clave:**
