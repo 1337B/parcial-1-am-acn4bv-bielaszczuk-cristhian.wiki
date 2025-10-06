@@ -1,0 +1,3 @@
+- Textos suficientemente contrastados (paleta en `colors.xml`).
+- Tamaños mínimos de toque (botones con padding).
+- Mensajes claros de error y acción.
