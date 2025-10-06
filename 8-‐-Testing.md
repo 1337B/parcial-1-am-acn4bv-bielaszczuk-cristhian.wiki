@@ -1,0 +1,3 @@
+- **Unit**: `SpeedRuleEngine` (casos por clima/penalizaciones, clamps y límites admin).  
+- **UI/instrumentation**: render de dashboard, agregar historial, validaciones en Admin.  
+- **Contrato API**: parseo de JSON (códigos de clima).
