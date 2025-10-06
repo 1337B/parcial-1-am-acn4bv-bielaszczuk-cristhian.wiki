@@ -19,7 +19,7 @@
 
 > Expectativa mock vs Realidad
 
-<img width="450" height="1000" alt="DriverDashb" src="https://github.com/user-attachments/assets/647a827f-ff1d-4c96-88be-72b9c2ce880d" />
+<img width="440" height="960" alt="DriverDashb" src="https://github.com/user-attachments/assets/647a827f-ff1d-4c96-88be-72b9c2ce880d" />
 <img width="458" height="946" alt="driverc" src="https://github.com/user-attachments/assets/b7b9d478-4c54-48de-b17c-1688592bdc5b" />
 
 
@@ -80,3 +80,5 @@
 TO-DO
 **Futuro cercano:**
 - Botón “Gestionar usuarios” (navega al ABM).
+<img width="706" height="1600" alt="AdminABM" src="https://github.com/user-attachments/assets/92301602-f194-4316-b3d3-3b1e542f24ee" />
+
