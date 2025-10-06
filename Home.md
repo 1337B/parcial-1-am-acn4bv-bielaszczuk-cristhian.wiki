@@ -8,3 +8,5 @@ Fleet Safety calcula una **velocidad máxima segura** para cada contexto de cond
 - Recomendaciones **explicables** (se muestra el “por qué” del valor).
 - Configuración **sencilla** (mínimo, máximo y base).
 - **Confiable** con y sin conectividad (modo offline).
+
+* [Arquitectura y modulos](https://github.com/1337B/parcial-1-am-acn4bv-bielaszczuk-cristhian/wiki/Arquitectura-y-modulos)
